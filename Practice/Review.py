@@ -119,6 +119,7 @@ print("FOR LOOP")
 for number in range(1, 6):  # range(start, stop) generates numbers from start to stop-1
     print("Number:", number)
 
+
 # break statement - used to exit a loop prematurely
 # continue statement - used to skip the current iteration of a loop and move to the next iteration
 print("BREAK STATEMENT")
@@ -225,6 +226,10 @@ def AddNumber(num1, num2):
     return
 
 AddNumber(num1, num2)
+
+
+
+
 
 
 

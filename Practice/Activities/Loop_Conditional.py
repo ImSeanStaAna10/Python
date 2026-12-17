@@ -1,8 +1,8 @@
 
 # Simple student eligibility checker.
 # Data: student age, name, enrollment status, minimum age
-
 print("STUDENT ELIGIBILITY CHECKER")    
+print()
 minimum_age = 18
 is_registered = False
 
@@ -27,10 +27,11 @@ print("Registration process completed.")
 print()
 
 
+
+
 # Student Average Grade Calculator
-
 print("STUDENT AVERAGE GRADE CALCULATOR")
-
+print()
 while True:
     continue_input = input("Do you want to calculate a student's average grade? (yes/no): ").strip().lower()
     if continue_input != "yes":

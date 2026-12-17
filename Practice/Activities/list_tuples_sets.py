@@ -39,10 +39,13 @@ for index in range (len(student_info)):
     print(f"Index: {index}: {student_info[index]}")
 print()
 
+
+
+
  
 # Unique Student Name Challenge / sets
 print("UNIQUE STUDENT CHALLENGE:") 
-
+print()
 group_a = {"Sean", "John", "Karl", "Jane" , "Sheryn"}
 group_b = {"Sofia", "Fiona" , "Karl", "Jasmin" , "Jamie"}
 
